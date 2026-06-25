@@ -43,7 +43,6 @@ Desarrollar una aplicación web que permita administrar información almacenada 
 
 # Estructura del Proyecto
 
-(Insertar imagen de la estructura del proyecto)
 
 ![Estructura Proyecto](./screenshots/estructura-proyecto.png)
 
@@ -52,7 +51,6 @@ Desarrollar una aplicación web que permita administrar información almacenada 
 
 # Diseño de Base de Datos
 
-(Insertar imagen del modelo o tablas)
 
 ![Base de Datos](./screenshots/base-datos.png)
 
